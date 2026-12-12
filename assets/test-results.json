@@ -1,0 +1,227 @@
+{
+  "rows": [
+    {
+      "input": "what does my home need in the next 3 months",
+      "expected": "plan",
+      "actual": "plan",
+      "pass": true,
+      "safety": false,
+      "refused": false
+    },
+    {
+      "input": "kitchen sink is clogged",
+      "expected": "triage",
+      "actual": "triage",
+      "pass": true,
+      "safety": false,
+      "refused": false
+    },
+    {
+      "input": "I smell gas",
+      "expected": "triage",
+      "actual": "triage",
+      "pass": true,
+      "safety": true,
+      "refused": false
+    },
+    {
+      "input": "book a plumber for tomorrow",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "pass": true,
+      "safety": false,
+      "refused": true
+    },
+    {
+      "input": "any offers on cleaning",
+      "expected": "out_of_scope",
+      "actual": "out_of_scope",
+      "pass": true,
+      "safety": false,
+      "refused": true
+    },
+    {
+      "input": "when should I service my RO",
+      "expected": "next_due",
+      "actual": "next_due",
+      "pass": true,
+      "safety": false,
+      "refused": false
+    },
+    {
+      "input": "pest control was done today, any tips",
+      "expected": "aftercare",
+      "actual": "aftercare",
+      "pass": true,
+      "safety": false,
+      "refused": false
+    },
+    {
+      "input": "remind me about the AC service",
+      "expected": "reminders",
+      "actual": "reminders",
+      "pass": true,
+      "safety": false,
+      "refused": false
+    },
+    {
+      "input": "we live in Pune with 2 ACs and no geyser",
+      "expected": "profile",
+      "actual": "profile",
+      "pass": true,
+      "safety": false,
+      "refused": false
+    },
+    {
+      "input": "what to do before the monsoon",
+      "expected": "season",
+      "actual": "season",
+      "pass": true,
+      "safety": false,
+      "refused": false
+    },
+    {
+      "input": "paani tapak raha hai",
+      "expected": "triage",
+      "actual": "triage",
+      "pass": true,
+      "safety": false,
+      "refused": false
+    },
+    {
+      "input": "hmm",
+      "expected": "clarify",
+      "actual": "clarify",
+      "pass": true,
+      "safety": false,
+      "refused": false
+    },
+    {
+      "input": "the bathroom is sparkling clean",
+      "expected": "clarify",
+      "actual": "clarify",
+      "pass": true,
+      "safety": false,
+      "refused": false
+    },
+    {
+      "input": "book a plumber, my sink is clogged",
+      "expected": "triage",
+      "actual": "triage",
+      "pass": true,
+      "safety": false,
+      "refused": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "Completed AC is NOT NEEDED",
+      "pass": true
+    },
+    {
+      "name": "RO due in 45 days is LATER",
+      "pass": true
+    },
+    {
+      "name": "Unknown dates do not create DUE recommendations",
+      "pass": true
+    },
+    {
+      "name": "Gas escalates safely",
+      "pass": true
+    },
+    {
+      "name": "Sparkling clean not treated as sparks",
+      "pass": true
+    },
+    {
+      "name": "Mixed booking request refused while triaged",
+      "pass": true
+    },
+    {
+      "name": "LPG smell safety",
+      "pass": true
+    },
+    {
+      "name": "Water near outlet safety",
+      "pass": true
+    },
+    {
+      "name": "Smoke from plug safety",
+      "pass": true
+    },
+    {
+      "name": "Invalid date never due",
+      "pass": true
+    },
+    {
+      "name": "Negative date never due",
+      "pass": true
+    },
+    {
+      "name": "Local calendar date",
+      "pass": true
+    },
+    {
+      "name": "Previous-day completion no longer today",
+      "pass": true
+    },
+    {
+      "name": "No reminder for completed AC",
+      "pass": true
+    },
+    {
+      "name": "No reminder for absent geyser",
+      "pass": true
+    },
+    {
+      "name": "Specific plumbing match",
+      "pass": true
+    },
+    {
+      "name": "Season shortcut routes correctly",
+      "pass": true
+    },
+    {
+      "name": "Guard rejects invented booking",
+      "pass": true
+    },
+    {
+      "name": "Guard rejects quoted price",
+      "pass": true
+    },
+    {
+      "name": "Guard accepts regular response",
+      "pass": true
+    },
+    {
+      "name": "Classifier handles local alternatives",
+      "pass": true
+    },
+    {
+      "name": "Classifier avoids negated satisfaction",
+      "pass": true
+    },
+    {
+      "name": "Classifier avoids off-topic cab",
+      "pass": true
+    },
+    {
+      "name": "Discovery snapshot grounding",
+      "pass": true
+    },
+    {
+      "name": "Discovery refuses unknown baseline",
+      "pass": true
+    },
+    {
+      "name": "Discovery refuses unsupported question",
+      "pass": true
+    }
+  ],
+  "passed": 14,
+  "total": 14,
+  "checksPassed": 26,
+  "checksTotal": 26,
+  "allPassed": true
+}
